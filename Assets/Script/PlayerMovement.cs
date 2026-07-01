@@ -16,7 +16,14 @@ public class PlayerMovement : NetworkBehaviour
 
     public override void OnNetworkSpawn()
     {
-        Debug.Log($"Object: {name} | LocalClientId: {NetworkManager.Singleton.LocalClientId} | OwnerClientId: {OwnerClientId} | IsOwner: {IsOwner}");
+        Debug.Log("==================================");
+        Debug.Log($"Player Name     : {name}");
+        Debug.Log($"Local Client ID : {NetworkManager.Singleton.LocalClientId}");
+        Debug.Log($"Owner Client ID : {OwnerClientId}");
+        Debug.Log($"IsServer        : {IsServer}");
+        Debug.Log($"IsClient        : {IsClient}");
+        Debug.Log($"IsOwner         : {IsOwner}");
+        Debug.Log("==================================");
 
         if (!IsOwner)
         {
